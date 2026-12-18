@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Akash Maurya (Akki) — Coder With BCA developer portfolio">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Akash Maurya (Akki) — tekzo_akki developer portfolio">
   <defs>
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#050911" />
@@ -35,7 +35,7 @@
   <!-- Eyebrow pill -->
   <rect x="76" y="88" width="320" height="38" rx="19" fill="#0d1c30" stroke="#5cd6f5" stroke-opacity="0.35" stroke-width="1.2" />
   <circle cx="102" cy="107" r="5" fill="#7ef0c1" />
-  <text x="118" y="113" font-family="'JetBrains Mono', Consolas, monospace" font-size="15" font-weight="600" letter-spacing="1.8" fill="#7ef0c1">CODER WITH BCA · PORTFOLIO</text>
+  <text x="118" y="113" font-family="'JetBrains Mono', Consolas, monospace" font-size="15" font-weight="600" letter-spacing="1.8" fill="#7ef0c1">TEKZO_AKKI · PORTFOLIO</text>
 
   <!-- Main Heading -->
   <text x="76" y="220" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="76" font-weight="800" letter-spacing="-1.5" fill="#eef6ff">Akash Maurya</text>
@@ -58,14 +58,14 @@
   </g>
 
   <!-- URL footer -->
-  <text x="76" y="560" font-family="'JetBrains Mono', Consolas, monospace" font-size="16" fill="#5cd6f5">coder-with-bca.github.io/Portfolio/</text>
+  <text x="76" y="560" font-family="'JetBrains Mono', Consolas, monospace" font-size="16" fill="#5cd6f5">tekzoakki.github.io/Portfolio/</text>
 
-  <!-- Right-side orbital rings & Coder With BCA logo -->
+  <!-- Right-side orbital rings & tekzo_akki logo -->
   <g transform="translate(930, 315)">
     <circle r="196" fill="none" stroke="#5cd6f5" stroke-opacity="0.16" stroke-width="1.5" stroke-dasharray="10 10" />
     <circle r="164" fill="none" stroke="#7ef0c1" stroke-opacity="0.28" stroke-width="2" />
     <path d="M -164 0 A 164 164 0 0 1 116 -116" fill="none" stroke="#5cd6f5" stroke-width="3.5" stroke-linecap="round" />
     <circle cx="116" cy="-116" r="6" fill="#7ef0c1" />
-    <image href="coder-with-bca-logo.png" x="-132" y="-132" width="264" height="264" />
+    <image href="tekzo-akki-logo.png" x="-132" y="-132" width="264" height="264" />
   </g>
 </svg>
