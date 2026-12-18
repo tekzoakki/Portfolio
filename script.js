@@ -404,7 +404,7 @@
       }
 
       const formatted = [
-        `Collaboration Note for Akash Maurya (Coder With BCA)`,
+        `Collaboration Note for Akash Maurya (tekzo_akki)`,
         `Name: ${payload.name}`,
         `Reply Email: ${payload.email}`,
         `Topic: ${payload.topic}`,

@@ -1,6 +1,6 @@
-# Coder With BCA — Portfolio
+# tekzo_akki — Portfolio
 
-A static developer portfolio for **Akash Maurya (Akki)**, creator behind **Coder With BCA**.
+A static developer portfolio for **Akash Maurya (Akki)**, creator behind **tekzo_akki**.
 Built with plain HTML, CSS, and JavaScript—no frameworks or build step required, and ready to deploy to GitHub Pages at `/Portfolio/`.
 
 ## Files
@@ -8,7 +8,7 @@ Built with plain HTML, CSS, and JavaScript—no frameworks or build step require
 - `index.html` — Page markup, semantic sections, metadata, and JSON-LD schema
 - `styles.css` — Dark-navy/cyan/mint theme, responsive layout, orbital emblem animation, and `prefers-reduced-motion` support
 - `script.js` — Mobile menu drawer, scroll progress bar, progressive reveal animations, and contact form validation/clipboard copy
-- `assets/coder-with-bca-logo.png` — Circular logo emblem used in the header and hero
+- `assets/tekzo-akki-logo.png` — Circular logo emblem used in the header and hero
 - `assets/favicon.svg` — Editable vector favicon
 - `assets/social-preview.svg` — Editable SVG source for the social sharing card
 - `assets/social-preview.png` — 1200×630 Open Graph / Twitter preview image
@@ -30,7 +30,7 @@ Then open `http://localhost:8080/` in your browser. To mirror the GitHub Pages `
 1. Put all files (`index.html`, `styles.css`, `script.js`, `assets/`, `README.md`, `LICENSE`) at the root of your `Portfolio` repository.
 2. Open **Settings → Pages** in the repository.
 3. Choose **Deploy from a branch**, select your main branch and `/ (root)`, and save.
-4. Your site will be served at `https://coder-with-bca.github.io/Portfolio/`.
+4. Your site will be served at `https://tekzoakki.github.io/Portfolio/`.
 
 ## Enabling Real Contact Form Submissions Later
 
